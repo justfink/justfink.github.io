@@ -1,1 +1,1 @@
-Tesla
+Tesla Home Assistant
